@@ -15,7 +15,6 @@ import com.github.houbb.nlp.hanzi.similar.support.similar.HanziSimilarContext;
 import com.github.houbb.nlp.hanzi.similar.support.similar.HanziSimilars;
 
 import java.util.ArrayList;
-import java.util.Collections;
 import java.util.List;
 
 /**
@@ -271,7 +270,7 @@ public final class HanziSimilarBs {
 
         List<String> mapList = hanziSimilarListData.similarList(wordStr);
         if(CollectionUtil.isEmpty(mapList)) {
-            return Collections.emptyList();
+            return new ArrayList<>();
         }
         int size = Math.min(limit, mapList.size());
         // 返回新的列表，防御编程。
